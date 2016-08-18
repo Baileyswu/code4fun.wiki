@@ -114,7 +114,7 @@
     ~~1004	Danganronpa	48.67%(1102/2264) 暴力~~  
     1005	Rubik's Cube	22.58%(7/31)  
     1006	Robots	15.00%(6/40)  
-    1007	Mountain	9.68%(48/496)  
+    1007	Mountain	9.68%(48/496) 状压DP 容斥  
     ~~1008	Special Tetrahedron	18.36%(94/512) 暴力~~  
     1009	This world need more Zhu	2.38%(3/126)  
     1010	Alice and Bob	9.89%(9/91)  
@@ -126,13 +126,13 @@
     ~~1002 Hard problem 38.88%(474/1219)~~  
     1003 Captain is coding 11.11%(7/63)  
     1004 Death Sequence 26.41%(108/409)  
-    ~~1005 Road 24.48%(202/825)~~  
-    ~~1006 Counting Intersections 22.19%(201/906)~~  
+    ~~1005 Road 24.48%(202/825) 线段树 树状数组~~  
+    ~~1006 Counting Intersections 22.19%(201/906) 线段树~~  
     ***1007 cjj's string game 44.80%(125/279)***  
     1008 Cube again 13.24%(27/204)  
     1009  Stone game 9.68%(6/62)  
     1010 Lucky E 14.60%(20/137)  
-    ~~1011 Water problem 35.95%(568/1580)~~  
+    ~~1011 Water problem 35.95%(568/1580) 模拟~~  
 
 
 3. [2016 Multi-University Training Contest 2](http://acm.hdu.edu.cn/userloginex.php?cid=705)
@@ -151,6 +151,8 @@
 2. 初始化,可以为负的情况,位置错了
 3. 入坑容易退坑难
 4. string很慢
+5. 读题时mark高精度
+6. 输出格式
 
 
 ## Member
