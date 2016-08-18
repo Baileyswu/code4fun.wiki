@@ -1,7 +1,7 @@
 # AI's Wiki
 标签: AI
 ***
-[TOC]
+
 ## Todo List
     
     1. 图论: 树链剖分 网络流 差分约束 2-sat 连通性
