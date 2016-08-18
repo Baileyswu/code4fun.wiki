@@ -21,9 +21,9 @@
 
 1. [2014ACM/ICPC亚洲区广州站](https://njoj.org/Contest/841/)  2016-07-18 
 
-    >~~A	Dogs' Candies 暴力(CDQ分治+动态凸包)
+    ~~A	Dogs' Candies 暴力(CDQ分治+动态凸包)~~
 
-    B	The E-pang Palace~~
+    ~~B	The E-pang Palace~~
 
     ***C	Yong Zheng's Death*** 字符串
 
