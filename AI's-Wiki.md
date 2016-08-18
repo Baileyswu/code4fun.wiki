@@ -146,5 +146,5 @@ todolist关键字  CF题集
 网络流,DP,数据结构,图论
 todolist关键字 整理模板
 
-[Starry]()
+[Starry](https://starry-xin.github.io/)
 DP,图论,数学,字符串
