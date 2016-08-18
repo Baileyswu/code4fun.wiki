@@ -20,16 +20,27 @@
 ***（加粗加斜的是尝试了但没过的题）***
 
 1. [2014ACM/ICPC亚洲区广州站](https://njoj.org/Contest/841/)  2016-07-18 
+
     >~~A	Dogs' Candies 暴力(CDQ分治+动态凸包)
+
     B	The E-pang Palace~~
+
     ***C	Yong Zheng's Death*** 字符串
+
     D	Signal Interference 计算几何
+
     ~~E	Song Jiang's rank list~~
+
     F	Train Scheduling
+
     G	Squared Frequency
+
     H	Highway 计算几何
+
     ~~[I	Little Zu Chongzhi's Triangles 暴力 (状压DP)](http://blog.csdn.net/danliwoo/article/details/51987130)~~
+
     J	Yue Fei's Battle DP
+
     ~~K	How Many Maos Does the Guanxi Worth~~
 
 2. [2016 Multi-University Training Contest 1](http://acm.hdu.edu.cn/userloginex.php?cid=704) [题解2016-07-19](http://bestcoder.hdu.edu.cn/blog/2016-multi-university-training-contest-1-solutions-by-hit/)
