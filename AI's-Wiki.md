@@ -153,6 +153,7 @@
 4. string很慢
 5. 读题时mark高精度
 6. 输出格式
+7. 赛场带vimrc配置
 
 
 ## Member
