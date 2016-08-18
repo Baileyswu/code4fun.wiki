@@ -44,30 +44,53 @@
     ~~K	How Many Maos Does the Guanxi Worth~~
 
 2. [2016 Multi-University Training Contest 1](http://acm.hdu.edu.cn/userloginex.php?cid=704) [题解2016-07-19](http://bestcoder.hdu.edu.cn/blog/2016-multi-university-training-contest-1-solutions-by-hit/)
+
 ~~1001	Abandoned country	11.51%(346/3006) 图论 生成树
+
 [1002	Chess	7.61%(139/1826) 博弈 SG](http://blog.csdn.net/danliwoo/article/details/51968789)~~
+
 1003	Game	10.48%(11/105) 图论
+
 [~~1004	GCD	18.37%(153/833) 数据结构 RMQ MAP~~ *类似CF 475D*](http://blog.csdn.net/Danliwoo/article/details/51986407)
+
 [~~1005	Necklace	9.95%(37/372) DFS~~](https://thea-r.github.io/problem2.html)
+
 [~~1006	PowMod	10.22%(14/137) 数论 欧拉函数~~](http://blog.csdn.net/Danliwoo/article/details/51999865)
+
 1007	Rigid Frameworks	61.36%(27/44) 图论 二分图 projecteuler 434
+
 1008	Shell Necklace	17.19%(22/128) 数学 FFT
+
 1009	Solid Dominoes Tilings	53.70%(29/54) 轮廓线DP
+
 1010	Subway	8.42%(8/95) 数据结构 树
+
 ***1011	tetrahedron  17.23%(118/685) 计算几何 三维***
 
 5. [2016 Multi-University Training Contest 4](http://acm.hdu.edu.cn/userloginex.php?cid=707) [题解2016-07-28](http://bestcoder.hdu.edu.cn/blog/2016-multi-university-training-contest-4-solutions-by-fzu/)
+
 ~~1001 Another Meaning 25.33%(382/1508)DP+KMP~~ 
+
 1002 After a Sleepless Night 16.48%(15/91) 数据结构 图论
+
 1003 Bonds 8.58%(26/303) 图论 连通性
+
 1004 Filling 12.50%(2/16) Burnside 轮廓线DP
+
 [~~1005 Lucky7 17.91%(175/977) 数论 中国剩余定理~~](http://blog.csdn.net/danliwoo/article/details/52058069)
+
 1006 Substring 22.07%(173/784) 字符串 后缀数组
+
 1007 Treasure  15.38%(4/26) dfs 线段树
+
 1008 Turn Game 25.00%(2/8) 染色 DP
+
 1009 String problem 15.32%(34/222) 网络流
+
 ~~1010 The All-purpose Zero 24.70%(271/1097) LIS
+
 1011 Where Amazing Happens 47.91%(710/1482) 简单
+
 1012 Bubble Sort 25.38%(484/1907)树状数组~~
 
 6. [2016 Multi-University Training Contest 5](http://acm.hdu.edu.cn/userloginex.php?cid=708) [题解2016-08-02](http://bestcoder.hdu.edu.cn/blog/2016-multi-university-training-contest-5-solutions-by-zstu/)
