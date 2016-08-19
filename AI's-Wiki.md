@@ -124,14 +124,14 @@
 
     ~~1001 Median 18.65%(353/1893) 模拟~~  
     ~~1002 Hard problem 38.88%(474/1219) 数学 积分~~  
-    1003 Captain is coding 11.11%(7/63)  
+    1003 Captain is coding 11.11%(7/63) 二分  
     ***~~[1004 Death Sequence 26.41%(108/409)](https://thea-r.github.io/2016/08/19/HDU5860-Death-Sequence/)~~ 约瑟夫问题 递推***  
     ~~1005 Road 24.48%(202/825) 线段树 树状数组~~  
     ~~1006 Counting Intersections 22.19%(201/906) 线段树~~  
     ***1007 cjj's string game 44.80%(125/279) DP 矩阵快速幂***  
-    1008 Cube again 13.24%(27/204)  
-    1009  Stone game 9.68%(6/62)  
-    1010 Lucky E 14.60%(20/137)  
+    1008 Cube again 13.24%(27/204) 哈希 同构  
+    1009  Stone game 9.68%(6/62) 博弈 SG  
+    1010 Lucky E 14.60%(20/137) 树上DP  
     ~~1011 Water problem 35.95%(568/1580) 模拟~~  
 
 
