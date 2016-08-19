@@ -43,7 +43,7 @@
     [~~1006	PowMod	10.22%(14/137) 数论 欧拉函数~~](http://blog.csdn.net/Danliwoo/article/details/51999865)  
     1007	Rigid Frameworks	61.36%(27/44) 图论 二分图 projecteuler 434  
     1008	Shell Necklace	17.19%(22/128) 数学 FFT  
-    ***1009	Solid Dominoes Tilings	53.70%(29/54) 轮廓线DP***  
+    ***1009	Solid Dominoes Tilings	53.70%(29/54) 轮廓线DP 容斥***  
     1010	Subway	8.42%(8/95) 数据结构 树  
     ***1011	tetrahedron  17.23%(118/685) 计算几何 三维***  
 
