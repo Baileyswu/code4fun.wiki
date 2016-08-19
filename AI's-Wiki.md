@@ -125,7 +125,7 @@
     ~~1001 Median 18.65%(353/1893)~~  
     ~~1002 Hard problem 38.88%(474/1219)~~  
     1003 Captain is coding 11.11%(7/63)  
-    1004 Death Sequence 26.41%(108/409)  
+    ***~~[1004 Death Sequence 26.41%(108/409)](https://thea-r.github.io/2016/08/19/HDU5860-Death-Sequence/)~~***  
     ~~1005 Road 24.48%(202/825) 线段树 树状数组~~  
     ~~1006 Counting Intersections 22.19%(201/906) 线段树~~  
     ***1007 cjj's string game 44.80%(125/279)***  
