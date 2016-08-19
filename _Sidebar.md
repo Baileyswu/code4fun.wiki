@@ -1,1 +1,1 @@
-sidebar
+Welcome to AI's Wiki
