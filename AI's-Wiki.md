@@ -135,7 +135,22 @@
     ~~1011 Water problem 35.95%(568/1580) 模拟~~  
 
 
-3. [2016 Multi-University Training Contest 2](http://acm.hdu.edu.cn/userloginex.php?cid=705)
+3. [2016 Multi-University Training Contest 2](http://acm.hdu.edu.cn/userloginex.php?cid=705) 2016-08-26
+
+  ~~1001 Acperience 18.24%(504/2763)~~  
+  1002 Born Slippy 12.27%(20/163)  
+  1003 Call It What You Want 0.00%(0/215)  
+  1004 Differencia 10.13%(8/79)  
+  1005 Eureka 6.13%(129/2103)  
+  1006 Fantasia 8.00%(30/375)  
+  1007 Glorious Brilliance 3.28%(2/61)  
+  1008  Helter Skelter 5.62%(20/356)  
+  ~~1009 It's All In The Mind 34.33%(709/2065)~~  
+  1010 Join The Future 14.81%(4/27)  
+  ~~1011 Keep On Movin 47.73%(694/1454)~~  
+  1012 La Vie en rose 33.41%(284/850)  
+  1013 Memento Mori 4.17%(1/24)  
+
 
 4. [2016 Multi-University Training Contest 3](http://acm.hdu.edu.cn/userloginex.php?cid=706) 
 
