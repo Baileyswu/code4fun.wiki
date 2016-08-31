@@ -126,10 +126,10 @@ DP,图论,数学,字符串
     ~~1001	A water problem	21.29%(1238/5814) 模拟  
     [1002	Zhu and 772002	19.99%(434/2171) 高斯消元](http://blog.csdn.net/Danliwoo/article/details/52214676)~~  
     1003	Magic boy Bi Luo with his excited tree	16.82%(107/636)  
-    ~~1004	Danganronpa	48.67%(1102/2264) 暴力~~  
+    [~~1004	Danganronpa	48.67%(1102/2264) 暴力~~](https://thea-r.github.io/2016/08/20/HDU5835-Danganronpa/)  
     1005	Rubik's Cube	22.58%(7/31)  
     1006	Robots	15.00%(6/40)  
-    1007	Mountain	9.68%(48/496) 状压DP 容斥  
+    [~~1007	Mountain	9.68%(48/496) 状压DP 容斥~~](https://thea-r.github.io/2016/08/16/HDU5838-Mountain/)  
     ~~1008	Special Tetrahedron	18.36%(94/512) 暴力~~  
     1009	This world need more Zhu	2.38%(3/126)  
     1010	Alice and Bob	9.89%(9/91)  
@@ -141,8 +141,8 @@ DP,图论,数学,字符串
     ~~1002 Hard problem 38.88%(474/1219) 数学 积分~~  
     1003 Captain is coding 11.11%(7/63) 二分  
     ***~~[1004 Death Sequence 26.41%(108/409)](https://thea-r.github.io/2016/08/19/HDU5860-Death-Sequence/)~~ 约瑟夫问题 递推***  
-    ~~1005 Road 24.48%(202/825) 线段树 树状数组~~  
-    ~~1006 Counting Intersections 22.19%(201/906) 线段树~~  
+    [~~1005 Road 24.48%(202/825) 线段树 树状数组~~](https://thea-r.github.io/2016/08/19/HDU5861-Road/)  
+    [~~1006 Counting Intersections 22.19%(201/906) 线段树~~](https://thea-r.github.io/2016/08/19/HDU5862-Counting-Intersections/)  
     ***1007 cjj's string game 44.80%(125/279) DP 矩阵快速幂***  
     1008 Cube again 13.24%(27/204) 哈希 同构  
     1009  Stone game 9.68%(6/62) 博弈 SG  
