@@ -15,6 +15,9 @@
 
 重点是前三个,理解深入.
 
+## Prepare
+2016年10月17-18日 CCPC杭州站  
+
 ## Training
 
 ***（加粗加斜的是尝试了但没过的题）***
@@ -172,13 +175,13 @@
 
 
 ## Member
-[Danliwoo](http://blog.csdn.net/danliwoo)
-数学,计算几何,数据结构,字符串
-todolist关键字  CF题集
-
-[Thea](https://thea-r.github.io/)
-网络流,DP,数据结构,图论
-todolist关键字 整理模板
-
-[Starry](https://starry-xin.github.io/)
-DP,图论,数学,字符串
+[Danliwoo](http://blog.csdn.net/danliwoo)  
+数学,计算几何,数据结构,字符串  
+todolist关键字  CF题集  
+  
+[Thea](https://thea-r.github.io/)  
+网络流,DP,数据结构,图论  
+todolist关键字 整理模板  
+  
+[Starry](https://starry-xin.github.io/)  
+DP,图论,数学,字符串  
