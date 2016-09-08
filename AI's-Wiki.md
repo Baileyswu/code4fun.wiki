@@ -28,7 +28,12 @@ todolist关键字 整理模板
 DP,图论,数学,字符串  
 
 ## Prepare
-2016年10月17-18日 CCPC杭州站  
+2016年9月10日  ICPC香港网络赛
+2016年10月17-18日 CCPC杭州站
+2016年11月5-6日 ICPC香港现场赛  
+
+## Kattis测试
+1. 头文件： 可用`#include <bits/stdc++.h>`  
 
 ## Training
 
@@ -166,6 +171,9 @@ DP,图论,数学,字符串
   ***1012 La Vie en rose 33.41%(284/850) DP bitset***  
   1013 Memento Mori 4.17%(1/24) 有序表  
 
+1. 第二次PK赛 2016-09-03  
+
+2. NEERC CF组队赛 2016-09-04  
 
 4. [2016 Multi-University Training Contest 3](http://acm.hdu.edu.cn/userloginex.php?cid=706) 
 
