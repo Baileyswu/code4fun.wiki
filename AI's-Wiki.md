@@ -32,8 +32,10 @@ DP,图论,数学,字符串
 2016年10月17-18日 CCPC杭州站  
 2016年11月5-6日 ICPC香港现场赛   
 
-## Kattis测试
+## [Kattis](https://open.kattis.com)测试
 1. 头文件： 可用`#include <bits/stdc++.h>`  
+2. 行末空格、回车会返回AC，非PE非WA  
+3. while死循环返回RE  
 
 ## Training
 
