@@ -36,6 +36,7 @@ DP,图论,数学,字符串
 1. 头文件： 可用`#include <bits/stdc++.h>`  
 2. 行末空格、回车会返回AC，非PE非WA  
 3. while死循环返回RE  
+4. main函数：无返回值，按答案正确与否反悔AC/WA；返回非零值，无论答案正确与否返回RE  
 
 ## Training
 
