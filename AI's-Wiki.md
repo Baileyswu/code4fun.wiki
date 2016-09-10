@@ -188,7 +188,7 @@ DP,图论,数学,字符串
   E Dim Sum 6/7 (86%) 1.17 1.17  
   ~~F Crazy Driver 43/79 (54%) 1.61 1.47~~模拟  
   G k-Colouring of a Graph 3/8 (38%) 2.67 2.67图论  
-  ***H Let's Meet 8/42 (19%) 2.62 1.88**期望DP Gauss消元  
+  ***H Let's Meet 8/42 (19%) 2.62 1.88***期望DP Gauss消元  
   I Palindromes 4/7 (57%) 1.17 1.25  
   ~~J 0-1 Sequences 44/86 (51%) 1.91 1.93~~数学规律 逆元  
   ~~K Take Two Stones 80/86 (93%) 1.07 1.07~~博弈  
