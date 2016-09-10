@@ -28,15 +28,17 @@ todolist关键字 整理模板
 DP,图论,数学,字符串  
 
 ## Prepare
-2016年9月10日  ICPC香港网络赛  ***出线( •̀ ω •́ )y***  
+2016年9月10日  ICPC香港网络赛  **出线( •̀ ω •́ )y**  
 2016年10月17-18日 CCPC杭州站  
 2016年11月5-6日 ICPC香港现场赛   
 
 ## [Kattis](https://open.kattis.com)测试
-1. 头文件： 可用`#include <bits/stdc++.h>`  
-2. 行末空格、回车会返回AC，非PE非WA  
-3. while死循环返回RE  
-4. main函数：无返回值，按答案正确与否返回AC/WA；返回非零值，无论答案正确与否返回RE  
+1. gcc version g++ (Ubuntu 5.4.0-6ubuntu1~16.04.2) 5.4.0 20160609 with the following flags: -g -O2 -static -std=gnu++11 {files}. [文档](https://open.kattis.com/help/cpp)
+2. 头文件： 可用`#include <bits/stdc++.h>`  
+3. 行末空格、回车会返回AC，非PE非WA  
+4. while死循环返回RE  
+5. main函数：无返回值，按答案正确与否返回AC/WA；返回非零值，无论答案正确与否返回RE
+6. long long: %lld  
 
 ## Training
 
