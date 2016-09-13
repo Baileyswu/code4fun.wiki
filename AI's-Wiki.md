@@ -195,7 +195,7 @@ DP,图论,数学,字符串
   ~~J 0-1 Sequences 44/86 (51%) 1.91 1.93~~数学规律 逆元  
   ~~K Take Two Stones 80/86 (93%) 1.07 1.07~~博弈  
 
-4. [2016 ACM/ICPC Asia Regional Dalian Online](http://acm.hdu.edu.cn/diy/contest_show.php?cid=30387) 2016-09-11 
+4. [2016 ACM/ICPC Asia Regional Dalian Online](http://acm.hdu.edu.cn/diy/contest_show.php?cid=30387) 2016-09-11  
  1001 Different Circle Permutation 0.00%(0/0)  
  1002 Different GCD Subarray Query 0.00%(0/0)  
  1003 Alice's Adventure in Wonderland 0.00%(0/0)  
