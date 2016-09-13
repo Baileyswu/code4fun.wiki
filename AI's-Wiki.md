@@ -180,7 +180,7 @@ DP,图论,数学,字符串
 
 2. NEERC CF组队赛 2016-09-04  
 
-3. [Asia Hong Kong Online Preliminary](https://asiahk16prel.kattis.com/problems) 2016-09-11  
+3. [Asia Hong Kong Online Preliminary](https://asiahk16prel.kattis.com/problems) 2016-09-10  
 
   Solved / Tries Average tries Averages tries to solve  
   ***A A+B Problem 22/150 (15%) 3.41 2.05***FFT  
