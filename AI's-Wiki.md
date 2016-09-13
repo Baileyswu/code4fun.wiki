@@ -195,6 +195,18 @@ DP,图论,数学,字符串
   ~~J 0-1 Sequences 44/86 (51%) 1.91 1.93~~数学规律 逆元  
   ~~K Take Two Stones 80/86 (93%) 1.07 1.07~~博弈  
 
+4. [2016 ACM/ICPC Asia Regional Dalian Online](http://acm.hdu.edu.cn/diy/contest_show.php?cid=30387) 2016-09-11 
+ 1001 Different Circle Permutation 0.00%(0/0)  
+ 1002 Different GCD Subarray Query 0.00%(0/0)  
+ 1003 Alice's Adventure in Wonderland 0.00%(0/0)  
+ 1004 Number of Connected Subgraph 0.00%(0/0)  
+ 1005 Seats 0.00%(0/0)  
+ ~~1006 Football Games 100.00%(1/1)~~ 赛后发现是错的  
+ 1007 Friends and Enemies 0.00%(0/1)  
+ 1008 Function 0.00%(0/0)  
+ ~~1009 Sparse Graph 0.00%(0/11)~~ dfs+树状数组  
+ 1010 Weak Pair 50.00%(1/2)  
+
 
 4. [2016 Multi-University Training Contest 3](http://acm.hdu.edu.cn/userloginex.php?cid=706) 
 
