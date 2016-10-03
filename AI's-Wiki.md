@@ -185,7 +185,7 @@ DP,图论,数学,字符串
   ***A A+B Problem 22/150 (15%) 3.41 2.05***FFT  
   ***B Boxes 58/124 (47%) 2.03 1.93***数据结构 区间查询  
   ~~C Classrooms 33/102 (32%) 2.37 2.03~~贪心 STL multiset  
-  ~~***D Curious Cupid 26/70 (37%) 1.94 1.73***~~莫队  
+  [~~***D Curious Cupid 26/70 (37%) 1.94 1.73***~~莫队](http://blog.csdn.net/danliwoo/article/details/52728689)  
   E Dim Sum 6/7 (86%) 1.17 1.17  
   ~~F Crazy Driver 43/79 (54%) 1.61 1.47~~模拟  
   G k-Colouring of a Graph 3/8 (38%) 2.67 2.67图论  
