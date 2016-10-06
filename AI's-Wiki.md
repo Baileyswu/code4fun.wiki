@@ -229,7 +229,7 @@ DP,图论,数学,字符串
 
 ## STL
 1. priority_queue
-'''c++
+```c++
 struct cmp
 {
     bool operator ()(const int&a, const int&b)const
@@ -238,4 +238,4 @@ struct cmp
     }
 }
 priority_queue<int, vector<int>, cmp>;
-'''
+```
