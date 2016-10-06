@@ -225,3 +225,17 @@ DP,图论,数学,字符串
 6. 输出格式
 7. 赛场带vimrc配置
 8. 试机：递归深度，lld，PE，除以0
+
+
+## STL
+1. priority_queue
+'''c++
+struct cmp
+{
+    bool operator ()(const int&a, const int&b)const
+    {
+        return dis[a]<dis[b];//小根堆
+    }
+}
+priority_queue<int, vector<int>, cmp>;
+'''
