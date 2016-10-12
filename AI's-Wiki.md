@@ -209,6 +209,13 @@ DP,图论,数学,字符串
  ~~1009 Sparse Graph 0.00%(0/11)~~ dfs+树状数组  
  1010 Weak Pair 50.00%(1/2)  
 
+
+4. 2016 ACM/ICPC Asia Regional Qingdao Online 2016-09-17  
+
+4. 2016 ACM/ICPC Asia Regional Shenyang Online 2016-09-18  
+
+4. [ACM-ICPC国际大学生程序设计竞赛北京赛区(2016)网络赛](http://hihocoder.com/contest/acmicpc2016beijingonline) 2016-09-24  
+
 5. 2016弱校联盟十一专场 2题 排名100+可忽略 2016-10-02  
 
 6. 长春重现赛 5题 罚时 05:01:29 rank 71 2016-10-04  
@@ -224,7 +231,7 @@ DP,图论,数学,字符串
 5. 读题时mark高精度
 6. 输出格式
 7. 赛场带vimrc配置
-8. 试机：递归深度，lld，PE，除以0
+8. 试机：递归深度，lld，PE，除以0，下标为负，重启机器测还原
 
 
 ## STL
