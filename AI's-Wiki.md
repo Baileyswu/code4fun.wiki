@@ -217,6 +217,11 @@ DP,图论,数学,字符串
 10. [2016 Multi-University Training Contest 9](http://acm.hdu.edu.cn/userloginex.php?cid=712)
 
 
+5. 2016弱校联盟十一专场 2题 排名100+可忽略 2016-10-02  
+
+6. 长春重现赛 5题 罚时 05:01:29 rank 71 2016-10-04  
+
+7. CCPC东北重现赛 4题 罚时 04:14:22 rank 125 2016-10-06  
 
 ## Tips
 
