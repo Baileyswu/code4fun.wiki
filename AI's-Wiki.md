@@ -209,14 +209,6 @@ DP,图论,数学,字符串
  ~~1009 Sparse Graph 0.00%(0/11)~~ dfs+树状数组  
  1010 Weak Pair 50.00%(1/2)  
 
-
-4. [2016 Multi-University Training Contest 3](http://acm.hdu.edu.cn/userloginex.php?cid=706) 
-
-7. [2016 Multi-University Training Contest 6](http://acm.hdu.edu.cn/userloginex.php?cid=709)
-
-10. [2016 Multi-University Training Contest 9](http://acm.hdu.edu.cn/userloginex.php?cid=712)
-
-
 5. 2016弱校联盟十一专场 2题 排名100+可忽略 2016-10-02  
 
 6. 长春重现赛 5题 罚时 05:01:29 rank 71 2016-10-04  
