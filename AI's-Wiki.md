@@ -198,6 +198,7 @@ DP,图论,数学,字符串
   ~~K Take Two Stones 80/86 (93%) 1.07 1.07~~博弈  
 
 4. [2016 ACM/ICPC Asia Regional Dalian Online](http://acm.hdu.edu.cn/diy/contest_show.php?cid=30387) 2016-09-11  
+
  1001 Different Circle Permutation 0.00%(0/0)  
  1002 Different GCD Subarray Query 0.00%(0/0)  
  1003 Alice's Adventure in Wonderland 0.00%(0/0)  
@@ -209,18 +210,17 @@ DP,图论,数学,字符串
  ~~1009 Sparse Graph 0.00%(0/11)~~ dfs+树状数组  
  1010 Weak Pair 50.00%(1/2)  
 
+15. 2016 ACM/ICPC Asia Regional Qingdao Online 2016-09-17   
 
-4. 2016 ACM/ICPC Asia Regional Qingdao Online 2016-09-17  
+16. 2016 ACM/ICPC Asia Regional Shenyang Online 2016-09-18    
 
-4. 2016 ACM/ICPC Asia Regional Shenyang Online 2016-09-18  
+17. [ACM-ICPC国际大学生程序设计竞赛北京赛区(2016)网络赛](http://hihocoder.com/contest/acmicpc2016beijingonline) 2016-09-24   
 
-4. [ACM-ICPC国际大学生程序设计竞赛北京赛区(2016)网络赛](http://hihocoder.com/contest/acmicpc2016beijingonline) 2016-09-24  
+18. 2016弱校联盟十一专场 2题 排名100+可忽略 2016-10-02   
 
-5. 2016弱校联盟十一专场 2题 排名100+可忽略 2016-10-02  
+19. 2016中国大学生程序设计竞赛（长春）-重现赛 2016-10-04   
 
-6. 长春重现赛 5题 罚时 05:01:29 rank 71 2016-10-04  
-
-7. CCPC东北重现赛 4题 罚时 04:14:22 rank 125 2016-10-06  
+7. 2016CCPC东北地区大学生程序设计竞赛 - 重现赛 2016-10-06   
 
 ## Tips
 
